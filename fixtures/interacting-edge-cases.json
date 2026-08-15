@@ -1,0 +1,9 @@
+[
+  {"event_id":"late-30","doctor_id":"d-1","room_id":"r-1","start_time":"2026-08-20T09:30:00Z","end_time":"2026-08-20T10:00:00Z","patient_id":"p-late","source":"clinic-b"},
+  {"event_id":"early-00","doctor_id":"d-1","room_id":"r-1","start_time":"2026-08-20T09:00:00Z","end_time":"2026-08-20T09:45:00Z","patient_id":"p-early","source":"clinic-a"},
+  {"event_id":"room-clash","doctor_id":"d-2","room_id":"r-1","start_time":"2026-08-20T09:10:00Z","end_time":"2026-08-20T09:20:00Z","patient_id":"p-room","source":"clinic-c"},
+  {"event_id":"boundary-45","doctor_id":"d-1","room_id":"r-2","start_time":"2026-08-20T09:45:00Z","end_time":"2026-08-20T10:15:00Z","patient_id":"p-boundary","source":"clinic-a"},
+  {"event_id":"same-start-z","doctor_id":"d-3","room_id":"r-3","start_time":"2026-08-20T11:00:00Z","end_time":"2026-08-20T11:30:00Z","patient_id":"p-z","source":"clinic-a"},
+  {"event_id":"same-start-a","doctor_id":"d-3","room_id":"r-4","start_time":"2026-08-20T11:00:00Z","end_time":"2026-08-20T11:30:00Z","patient_id":"p-a","source":"clinic-b"},
+  {"event_id":"early-00","doctor_id":"d-1","room_id":"r-1","start_time":"2026-08-20T09:00:00Z","end_time":"2026-08-20T09:45:00Z","patient_id":"p-early","source":"clinic-a"}
+]
